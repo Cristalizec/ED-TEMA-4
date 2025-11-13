@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.graphapp.controller.GraphController"
+            prefWidth="550" prefHeight="400">
+
+    <top>
+        <Label text="Programa de Grafos - JavaFX"
+               style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 10;" />
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER" style="-fx-padding: 20;">
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="nodeField1" promptText="Nodo 1" prefWidth="100"/>
+                <TextField fx:id="nodeField2" promptText="Nodo 2" prefWidth="100"/>
+            </HBox>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Button fx:id="addNodeButton" text="Agregar Nodo" onAction="#onAddNode"/>
+                <Button fx:id="connectButton" text="Conectar" onAction="#onConnect"/>
+                <Button fx:id="checkConnectionButton" text="Verificar Conexión" onAction="#onCheckConnection"/>
+                <Button fx:id="showButton" text="Mostrar Grafo" onAction="#onShow"/>
+            </HBox>
+
+            <TextArea fx:id="resultArea" prefWidth="400" prefHeight="200"/>
+        </VBox>
+    </center>
+
+</BorderPane>

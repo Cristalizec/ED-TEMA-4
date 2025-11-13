@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.visualgraphapp.controller.GraphController"
+            prefWidth="800" prefHeight="600">
+
+    <top>
+        <Label text="Grafo Interactivo en JavaFX"
+               style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 10;" />
+    </top>
+
+    <left>
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <Label text="Agregar Nodo:"/>
+            <TextField fx:id="nodeNameField" promptText="Nombre del nodo"/>
+            <Button text="Agregar Nodo" onAction="#onAddNode"/>
+
+            <Separator/>
+
+            <Label text="Conectar Nodos:"/>
+            <TextField fx:id="node1Field" promptText="Nodo 1"/>
+            <TextField fx:id="node2Field" promptText="Nodo 2"/>
+            <Button text="Conectar" onAction="#onConnectNodes"/>
+
+            <Separator/>
+
+            <Button text="Mostrar Conexiones" onAction="#onShowConnections"/>
+            <TextArea fx:id="infoArea" prefWidth="200" prefHeight="200"/>
+        </VBox>
+    </left>
+
+    <center>
+        <Pane fx:id="graphPane" style="-fx-background-color: white; -fx-border-color: black;"/>
+    </center>
+
+</BorderPane>

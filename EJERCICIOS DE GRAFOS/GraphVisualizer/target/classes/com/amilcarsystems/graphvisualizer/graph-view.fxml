@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.amilcarsystems.graphvisualizer.controller.GraphController">
+
+    <top>
+        <HBox spacing="10" alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="Vértice 1:"/>
+            <TextField fx:id="vertex1Field" promptText="Ej. A"/>
+            <Label text="Vértice 2:"/>
+            <TextField fx:id="vertex2Field" promptText="Ej. B"/>
+            <Button text="Agregar Vértice" onAction="#onAddVertex"/>
+            <Button text="Agregar Arista" onAction="#onAddEdge"/>
+            <Button text="Limpiar" onAction="#onClear"/>
+        </HBox>
+    </top>
+
+    <center>
+        <Pane fx:id="graphPane" prefHeight="400" prefWidth="600" style="-fx-background-color: white;"/>
+    </center>
+
+    <bottom>
+        <VBox spacing="5">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="Lista de adyacencia:"/>
+            <TextArea fx:id="adjacencyArea" prefHeight="150" editable="false"/>
+        </VBox>
+    </bottom>
+</BorderPane>

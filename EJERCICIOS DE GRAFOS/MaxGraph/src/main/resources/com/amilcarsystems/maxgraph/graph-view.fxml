@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.maxgraph.controller.GraphController"
+            prefWidth="600" prefHeight="450">
+
+    <top>
+        <Label text="Visualizador de Grafos Interactivo"
+               style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 10;" />
+    </top>
+
+    <center>
+        <Canvas fx:id="canvas" width="500" height="300" />
+    </center>
+
+    <bottom>
+        <VBox spacing="8" style="-fx-padding: 10;">
+            <HBox spacing="10">
+                <TextField fx:id="nodeField1" promptText="Nodo 1" />
+                <TextField fx:id="nodeField2" promptText="Nodo 2" />
+                <Button text="Agregar Nodo" onAction="#onAddNode" />
+                <Button text="Conectar" onAction="#onAddEdge" />
+            </HBox>
+            <HBox spacing="10">
+                <TextField fx:id="startNodeField" promptText="Nodo de inicio" />
+                <Button text="Recorrido BFS" onAction="#onBFS" />
+                <Button text="Recorrido DFS" onAction="#onDFS" />
+            </HBox>
+            <TextArea fx:id="resultArea" prefHeight="100" wrapText="true" />
+        </VBox>
+    </bottom>
+</BorderPane>
